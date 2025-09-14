@@ -1,0 +1,4 @@
+
+ALTER TABLE users
+ADD COLUMN passcode VARCHAR(128) NULL AFTER password;
+
