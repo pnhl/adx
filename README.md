@@ -301,4 +301,3 @@ Dự án này được phát triển cho mục đích học tập và demo. Sử
 
 **Phiên bản**: 1.0.0  
 **Cập nhật**: 2024  
-**Tác giả**: AI Assistan
